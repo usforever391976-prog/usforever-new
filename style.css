@@ -83,3 +83,28 @@
 .contact-icon {
     transition: .25s ease;
 }
+
+.footer-registration {
+    margin-top: 18px;
+    padding: 14px 10px;
+    border-top: 1px solid rgba(218, 173, 75, 0.45);
+    text-align: center;
+    color: #d6d6d6;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.footer-registration strong {
+    color: #e5bd65;
+}
+
+.footer-separator {
+    color: #e5bd65;
+    margin: 0 8px;
+}
+
+@media (max-width: 600px) {
+    .footer-registration {
+        font-size: 11px;
+    }
+}
