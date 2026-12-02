@@ -108,3 +108,79 @@
         font-size: 11px;
     }
 }
+
+/* CONTACT GRID WITH CUSTOM ICONS */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    margin-top: 30px;
+}
+
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 18px;
+    background: rgba(5, 20, 42, 0.85);
+    border: 1px solid rgba(218, 173, 75, 0.45);
+    border-radius: 12px;
+    transition: 0.3s ease;
+    min-width: 0;
+}
+
+.contact-item:hover {
+    transform: translateY(-4px);
+    border-color: #e5bd65;
+    box-shadow: 0 5px 20px rgba(218, 173, 75, 0.18);
+}
+
+.contact-icon {
+    width: 48px;
+    height: 48px;
+    object-fit: contain;
+    flex-shrink: 0;
+    border-radius: 8px;
+}
+
+.contact-item small {
+    display: block;
+    color: #e5bd65;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: 1px;
+    margin-bottom: 6px;
+}
+
+.contact-item strong {
+    display: block;
+    color: #ffffff;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+.contact-item a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.contact-item a:hover {
+    color: #e5bd65;
+}
+
+@media (max-width: 600px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .contact-item {
+        padding: 15px;
+    }
+
+    .contact-icon {
+        width: 42px;
+        height: 42px;
+    }
+}
